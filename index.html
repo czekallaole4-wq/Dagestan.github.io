@@ -1,39 +1,128 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
 <head>
-  <title>Meine Website</title>
-</head>
-<body>
-  <h1>Hallo Welt!</h1>
-  <p>Das ist meine erste eigene Website.</p>
-</body>
-</html>
-<!DOCTYPE html>
-<html>
-<head>
-  <title>Meine Website</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meine Minecraft Mods</title>
   <style>
-    body { font-family: Arial; max-width: 800px; margin: auto; padding: 20px; }
-    h1 { color: #333; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #1a1a2e;
+      color: #eee;
+    }
+
+    header {
+      background-color: #4CAF50;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      color: white;
+    }
+
+    header p {
+      color: #d4edda;
+      margin-top: 5px;
+    }
+
+    .mods-container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .mod-card {
+      background-color: #16213e;
+      border: 2px solid #4CAF50;
+      border-radius: 10px;
+      padding: 20px;
+      transition: transform 0.2s;
+    }
+
+    .mod-card:hover {
+      transform: scale(1.03);
+    }
+
+    .mod-card h2 {
+      color: #4CAF50;
+      margin-bottom: 10px;
+    }
+
+    .mod-card p {
+      font-size: 0.95em;
+      line-height: 1.5;
+      color: #ccc;
+    }
+
+    .mod-card a {
+      display: inline-block;
+      margin-top: 15px;
+      background-color: #4CAF50;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .mod-card a:hover {
+      background-color: #45a049;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #888;
+      margin-top: 40px;
+    }
   </style>
 </head>
 <body>
 
-  <!-- Überschrift -->
-  <h1>Mein Name</h1> skip
+  <header>
+    <h1>⛏️ Meine Minecraft Mods</h1>
+    <p>Hier findest du alle meine selbst gemachten Mods</p>
+  </header>
 
-  <!-- Text -->
-  <p>Willkommen auf meiner Website!</p>
+  <div class="mods-container">
 
-  <!-- Bild -->
+    <!-- MOD 1 – hier anpassen! -->
+    <div class="mod-card">
+      <h2>🗡️ Mod Name Simplearmorcheat</h2>
+      <p>Kurze Beschreibung was der Mod macht. es ist ein undetected cheat </p>
+      <a href="#">Download</a>
+    </div>
 
-  <img src=" width="300">
+    <!-- MOD 2 – hier anpassen! -->
+    <div class="mod-card">
+      <h2>🌍 Mod Name Blazetoken</h2>
+      <p>Kurze Beschreibung was der Mod macht. MC token einloggen </p>
+      <a href="#">Download</a>
+    </div>
 
-  <!-- Link -->
-  <a href="https://google.com">Zu Google</a>
+    <!-- MOD 3 – hier anpassen! -->
+    <div class="mod-card">
+      <h2>🏠 Mod Name Totempopcharms</h2>
+      <p>Kurze Beschreibung was der Mod macht.wenn jmd popt kommt der charm </p>
+      <a href="#">Download</a>
+    </div>
 
-  <!-- Neue Seite verlinken -->
-  <a href="ueber-mich.html">Über mich</a>
+  </div>
+
+  <footer>
+    <p>Erstellt von [Dagestan ] · GitHub Pages</p>
+  </footer>
 
 </body>
-</html>
+</html><div class="mod-card">
+  <h2>🔥 Neuer Mod</h2>
+  <p>Beschreibung des Mods.</p>
+  <a href="DOWNLOAD-LINK">Download</a>
+</div>
